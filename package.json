@@ -1,0 +1,29 @@
+{
+  "name": "flakify",
+  "version": "1.0.1",
+  "description": "Unmask flaky tests by running them multiple times with beautiful real-time feedback",
+  "main": "bin/flakify.js",
+  "bin": {
+    "flakify": "./bin/flakify.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "test",
+    "flaky",
+    "testing",
+    "jest",
+    "vitest",
+    "cli"
+  ],
+  "author": "Marco Trevisani <marco.trevisani81@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trevonerd/flakify.git"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
